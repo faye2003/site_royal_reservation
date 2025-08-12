@@ -1,0 +1,89 @@
+<main class="home">
+  <!-- Section 1 -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Logements populaires – Mbour</h2>
+      <a href="#" class="see-all">Tout afficher</a>
+    </div>
+    <div class="grid">
+      <article class="card" *ngFor="let item of populaireMbour">
+        <div class="media">
+          <img [src]="item.img" [alt]="item.title" loading="lazy" />
+        </div>
+        <div class="meta">
+          <div class="row">
+            <h3 class="title">{{ item.title }}</h3>
+            <span class="rating" *ngIf="item.rating">
+              ★ {{ item.rating | number:'1.2-2' }}
+            </span>
+          </div>
+          <div class="location">{{ item.location }}</div>
+          <div class="dates" *ngIf="item.dates">{{ item.dates }}</div>
+          <div class="price">
+            <span class="value"
+              ><strong>{{ item.pricePerNight }}</strong
+              ><span class="unit">
+                {{ item.location === 'Mbour' ? ' XOF' : ' €' }}</span
+              ></span
+            >
+            <span class="per"> / nuit</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Section 2 -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Logements disponibles le mois prochain – Paris</h2>
+      <a href="#" class="see-all">Tout afficher</a>
+    </div>
+    <div class="grid">
+      <article class="card" *ngFor="let item of prochainParis">
+        <div class="media">
+          <img [src]="item.img" [alt]="item.title" loading="lazy" />
+        </div>
+        <div class="meta">
+          <div class="row">
+            <h3 class="title">{{ item.title }}</h3>
+            <span class="rating" *ngIf="item.rating">★ {{ item.rating | number:'1.2-2' }}</span>
+          </div>
+          <div class="location">{{ item.location }}</div>
+          <div class="dates" *ngIf="item.dates">{{ item.dates }}</div>
+          <div class="price">
+            <span class="value"><strong>{{ item.pricePerNight }}</strong><span class="unit"> €</span></span>
+            <span class="per"> / nuit</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Section 3 -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Logements – Abidjan</h2>
+      <a href="#" class="see-all">Tout afficher</a>
+    </div>
+    <div class="grid">
+      <article class="card" *ngFor="let item of abidjan">
+        <div class="media">
+          <img [src]="item.img" [alt]="item.title" loading="lazy" />
+        </div>
+        <div class="meta">
+          <div class="row">
+            <h3 class="title">{{ item.title }}</h3>
+            <span class="rating" *ngIf="item.rating">★ {{ item.rating | number:'1.2-2' }}</span>
+          </div>
+          <div class="location">{{ item.location }}</div>
+          <div class="dates" *ngIf="item.dates">{{ item.dates }}</div>
+          <div class="price">
+            <span class="value"><strong>{{ item.pricePerNight }}</strong><span class="unit"> €</span></span>
+            <span class="per"> / nuit</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>

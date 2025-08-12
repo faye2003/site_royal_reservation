@@ -1,1 +1,13 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  --radius-pill: 999px;
+  --neutral-100: #f7f7f7;
+  --neutral-200: #eeeeee;
+  --border: #dddddd;
+  --text: #222222;
+  --brand: #543c5a;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--text); }
+.material-symbols-outlined { font-variation-settings: 'wght' 500; vertical-align: middle; }
